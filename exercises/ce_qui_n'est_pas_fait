@@ -1,0 +1,6 @@
+Ce fichier contient ce qui n'est pas fait des exercices : 
+
+--> Standart_library_types : iterators3 : Les deux derniers tests sont ignorés
+
+--> Conversions            : from_str : 8 tests ignorés, deux passés
+--> Advansed_errors         : Tout le dossier n'est pas fait 
